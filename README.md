@@ -126,3 +126,4 @@ Spring Boot 기반의 백엔드 개발을 중심으로 웹 서비스를 개발�
 
 - 📧 Email : aking0520@naver.com
 - 🌐 Portfolio : Coming Soon
+- blog: https://velog.io/@wooga02/posts

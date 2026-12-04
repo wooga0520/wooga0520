@@ -28,11 +28,11 @@ Spring Boot 기반의 백엔드 개발을 중심으로 웹 서비스를 개발�
 
 ## 📜 자격증
 
-
-
 [![AWS Certified Solutions Architect – Associate](https://img.shields.io/badge/AWS-SAA--C03-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/b91f712c-d1fd-4293-a1db-dacd9209fa4b/public_url)
+[![Certified Kubernetes Administrator](https://img.shields.io/badge/Kubernetes-CKA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/215f106e-b44c-44bd-b4c3-aa04eb5c1ef2/public_url)
 
-**AWS Certified Solutions Architect – Associate (SAA-C03)**
+- **AWS Certified Solutions Architect – Associate (SAA-C03)**
+- **Certified Kubernetes Administrator (CKA)** 
 
 
 

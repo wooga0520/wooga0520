@@ -73,46 +73,6 @@ Spring Boot 기반의 백엔드 개발을 중심으로 웹 서비스를 개발�
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 
 
----
-
-# 🚀 프로젝트
-
-## 🦁 삼육대학교 멋쟁이사자처럼 12기 모집 페이지
-
-**기간**
-- 2024.03 ~ 2024.06
-
-**소개**
-- 삼육대학교 멋쟁이사자처럼 12기 모집을 위한 공식 웹사이트 개발
-
-**담당 역할**
-- 프론트엔드 개발 및 유지보수
-
-**기술 스택**
-- React
-- Vite
-
----
-
-## 💬 W.A.D (What Are You Doin?)
-
-**기간**
-- 2024.05
-
-**소개**
-- 개발 입문자를 위한 ChatGPT 기반 커뮤니티 서비스
-
-**담당 역할**
-- 백엔드 개발
-
-**기술 스택**
-- Spring Boot
-- MySQL
-
-**수상**
-- 삼육대학교 SW 경진대회 우수상(3위)
-
----
 
 # 🏆 수상
 
@@ -125,5 +85,5 @@ Spring Boot 기반의 백엔드 개발을 중심으로 웹 서비스를 개발�
 # 📫 Contact
 
 - 📧 Email : aking0520@naver.com
-- 🌐 Portfolio : Coming Soon
+- 🌐 Portfolio : https://wogoawooga.dev
 - blog: https://velog.io/@wooga02/posts

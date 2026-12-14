@@ -14,6 +14,14 @@ Spring Boot 기반의 백엔드 개발을 중심으로 웹 서비스를 개발�
 
 ---
 
+# 📫 Contact
+
+- 📧 Email : aking0520@naver.com
+- 🌐 Portfolio : https://wogoawooga.dev
+- blog: https://velog.io/@wooga02/posts
+
+---
+
 # 💼 경력
 
 ### 상상스토리 | 웹 개발자
@@ -82,8 +90,4 @@ Spring Boot 기반의 백엔드 개발을 중심으로 웹 서비스를 개발�
 
 ---
 
-# 📫 Contact
 
-- 📧 Email : aking0520@naver.com
-- 🌐 Portfolio : https://wogoawooga.dev
-- blog: https://velog.io/@wooga02/posts
